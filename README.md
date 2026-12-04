@@ -74,7 +74,7 @@ a modifier can be one of 3 randomly picked options that change a run, you can se
 ### Notes
 
 - Glaxion riven and full build are optional but allows for less delays between waves, resulting in faster waves
-- Glaxion riven is fr corrosive sc -harmless stat (no riven runs rime rounds, no shred runs rime rounds, no riven no shred runs rime rounds and vigilante fervor)
+- Glaxion riven is fr corrosive sc -harmless stat (no riven runs rime rounds, no primed shred runs rime rounds, no riven no primed shred runs rime rounds and vigilante fervor)
 - Ripkas riven is cc ic md -harmless stat (no riven runs corrupt charge)
 - Aksondal is optional, mostly used for nidus or khora who are worse at the strategy and cant insta flick, this will be explained upon further in the guide. Do note that theoretically it could result in less endo, but this hasn't been tested
 - Aksondal riven is mc fr -harmless stat (no riven drops the riven for lethal torrent and drops primed quickdraw for tainted clip)
